@@ -1,0 +1,10 @@
+{
+  "_comment": "Sky Corridor (retsu) slot replaced with an evolution weapon of the matching weapon class. Verified in-game on MHF-Z v1.52.79 JP.",
+
+  "keith":  { "retsu": 16365 },
+  "ria":    { "retsu": 16362 },
+  "leila":  { "retsu": 17147 },
+  "flora":  { "retsu": 17214 },
+  "flau":   { "retsu": 16890 },
+  "chloe":  { "retsu": 17215 }
+}

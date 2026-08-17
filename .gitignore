@@ -1,0 +1,18 @@
+# Game data - never commit these
+*.bin
+*.decd
+*.meta
+data/
+output/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
